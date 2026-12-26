@@ -15,7 +15,7 @@ Qwen2.5 3B on Ollama, CPU only (i5-8365U). 12 questions about a fictional notes 
 
 On 8 extra questions meant to need the cloud, the final router sent all 8 there. The cloud agent got 5 right, gave 2 wrong answers, and once gave no answer after repeated Groq rate-limit errors.
 
-Limits: small synthetic vault, short lookup questions, keyword grading (I read the graded answers by hand; the routed q10 answers pass with muddled reasoning, and one adds a reason the notes never give). q1 to q5 shaped the pre-filter. The final router was tuned against recorded answers to q1 to q12 and f1 to f4, so only f5 to f8 are held out for it: all 4 went to the cloud, 2 were answered correctly.
+Limits: small synthetic vault, short lookup questions, keyword grading (the answers were also read through; the routed q10 answers pass with muddled reasoning, and one adds a reason the notes never give). q1 to q5 shaped the pre-filter. The final router was tuned against recorded answers to q1 to q12 and f1 to f4, so only f5 to f8 are held out for it: all 4 went to the cloud, 2 were answered correctly.
 
 ## What is here
 
@@ -53,4 +53,4 @@ The cloud route reads a Groq key from `~/.hermes/.env`, under the variable name 
 
 ## Credits
 
-Hermes Agent is by Nous Research. The plugin, router and benchmark are mine, built with help from Claude Code. MIT licensed.
+Hermes Agent is by Nous Research. The plugin, router and benchmark were made with Claude Code. MIT licensed.
