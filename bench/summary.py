@@ -12,7 +12,7 @@ for r in rows:
         turns[r["run"]] = r if not old else {**r, "labels": old["labels"] + r["labels"], **{k: old[k] + r[k] for k in
             ("model_calls", "tool_calls", "input_tokens", "output_tokens")}}
 # Excluded: runs that hit the host's *daily* request quota. They measure the quota, not the agent.
-quota = {r["run"] for r in rows if r["kind"] == "api_error" and "'type': 'requests'" in str(r["error"])}
+quota = {r["run"] for r in rows if r["kind"] == "api_error" and "(RPD)" in str(r["error"])}
 questions = {q["id"]: q for q in json.loads((Path(__file__).parent / "questions.json").read_text())
              + json.loads((Path(__file__).parent / "questions_fallback.json").read_text())}
 print("excluded for daily quota:", len(quota))
