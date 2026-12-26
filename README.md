@@ -15,7 +15,7 @@ Qwen2.5 3B on Ollama, CPU only (i5-8365U). 12 questions about a fictional notes 
 
 On 8 extra questions meant to need the cloud, the final router sent all 8 there. The cloud agent got 5 right, gave 2 wrong answers, and once gave no answer after repeated Groq rate-limit errors.
 
-Limits: small synthetic vault, short lookup questions, keyword grading (I read the graded answers by hand; one q10 answer passes with muddled reasoning). q1 to q5 shaped the pre-filter, and f1 to f4 shaped the final router.
+Limits: small synthetic vault, short lookup questions, keyword grading (I read the graded answers by hand; the routed q10 answers pass with muddled reasoning). q1 to q5 shaped the pre-filter, and f1 to f4 shaped the final router.
 
 ## What is here
 
