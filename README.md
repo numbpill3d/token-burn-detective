@@ -11,11 +11,11 @@ Qwen2.5 3B on Ollama, CPU only (i5-8365U). 12 questions about a fictional notes 
 | Before (Hermes with file tools) | 0/24 | 155 s | 6,317 |
 | Pre-filter only | 12/24 | 136 s | 3,224 |
 | Pre-filter + local route, first router | 24/24 | 42 s | 801 |
-| Final router, one round | 12/12 | 41 s | see `results/router2.jsonl` |
+| Final router | 24/24 | 43 s | 802 |
 
 On 8 extra questions meant to need the cloud, the final router sent all 8 there. The cloud agent got 5 right, gave 2 wrong answers, and once gave no answer after repeated Groq rate-limit errors.
 
-Limits: small synthetic vault, short lookup questions, keyword grading (I read the graded answers by hand; the routed q10 answers pass with muddled reasoning). q1 to q5 shaped the pre-filter. The final router was tuned against recorded answers to q1 to q12 and f1 to f4, so only f5 to f8 are held out for it: all 4 went to the cloud, 2 were answered correctly.
+Limits: small synthetic vault, short lookup questions, keyword grading (I read the graded answers by hand; the routed q10 answers pass with muddled reasoning, and one adds a reason the notes never give). q1 to q5 shaped the pre-filter. The final router was tuned against recorded answers to q1 to q12 and f1 to f4, so only f5 to f8 are held out for it: all 4 went to the cloud, 2 were answered correctly.
 
 ## What is here
 
