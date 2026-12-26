@@ -6,7 +6,7 @@ Sentry Agent Tracing for [Hermes Agent](https://github.com/NousResearch/hermes-a
 
 Qwen2.5 3B on Ollama, CPU only (i5-8365U). 12 questions about a fictional notes vault, two rounds each, medians per run.
 
-| | Correct | Time | Input tokens |
+| Version | Correct | Time | Input tokens |
 |---|---|---|---|
 | Before (Hermes with file tools) | 0/24 | 155 s | 6,317 |
 | Pre-filter only | 12/24 | 136 s | 3,224 |
