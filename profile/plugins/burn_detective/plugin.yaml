@@ -1,0 +1,5 @@
+name: burn_detective
+version: "0.1.0"
+description: "Sentry Agent Tracing for Hermes, including the tool-call repairs and retries Hermes hides, plus an optional deterministic note pre-filter."
+author: "numbpill3d"
+provides_hooks: [pre_llm_call, pre_api_request, post_api_request, api_request_error, on_tool_start, post_tool_call, pre_auxiliary_call, post_auxiliary_call, on_session_end]

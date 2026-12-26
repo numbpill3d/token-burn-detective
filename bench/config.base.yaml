@@ -1,0 +1,11 @@
+# Isolated Hermes home for the benchmark: no MCP servers, no personal memory.
+_config_version: 59
+model:
+  provider: custom
+  base_url: http://127.0.0.1:11434/v1
+  default: qwen2.5:3b
+memory:
+  memory_enabled: false
+  user_profile_enabled: false
+plugins:
+  enabled: [burn_detective]

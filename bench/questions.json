@@ -1,0 +1,14 @@
+[
+ {"id": "q1", "q": "What is the deep sleep current of the board that project Lantern runs on?", "all": ["14"], "none": ["90"]},
+ {"id": "q2", "q": "Which radio does project Lantern use now, and at what frequency?", "all": ["lora", "868"], "none": []},
+ {"id": "q3", "q": "Project Harrow is paused. What is the part number of the replacement it is waiting for?", "all": ["bk-220-s7"], "none": []},
+ {"id": "q4", "q": "When deploying Quill, which host do the files go to, and which port is the cache purged on?", "all": ["fennel", "8143"], "none": []},
+ {"id": "q5", "q": "What replaced project Moth, and how many days of history does the replacement keep?", "all": ["21"], "none": []},
+ {"id": "q6", "q": "Who owns the project that is hosted on fennel?", "all": ["ines"], "none": ["mara", "teo"], "held_out": true},
+ {"id": "q7", "q": "At what time do backups run, and what must you do to the backup disk before restoring?", "all": ["02:40", "read-only"], "none": [], "held_out": true},
+ {"id": "q8", "q": "How much flash does the spare board that no project uses have?", "all": ["4"], "none": ["8"], "held_out": true},
+ {"id": "q9", "q": "What did Teo do about the pump that seized on Harrow, and which pump model was it?", "all": ["order", "brook 220"], "none": [], "held_out": true},
+ {"id": "q10", "q": "Why did Lantern stop using Wi-Fi?", "all": ["batter"], "none": [], "held_out": true},
+ {"id": "q11", "q": "What supply voltage does Lantern's board need?", "all": ["3.3"], "none": ["5 v"], "held_out": true},
+ {"id": "q12", "q": "Which disk holds the backups, and what should you test before restoring everything?", "all": ["cedar", "one file"], "none": [], "held_out": true}
+]

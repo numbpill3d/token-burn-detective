@@ -1,0 +1,10 @@
+[
+ {"id": "f1", "q": "Which gadget waters the plants, and who looks after it?", "all": ["harrow", "teo"], "none": [], "kind": "search should miss"},
+ {"id": "f2", "q": "What made the roof gadget run out of power every night?", "all": ["wi-fi"], "none": [], "kind": "search should miss"},
+ {"id": "f3", "q": "What is the landlord's phone number?", "all": [], "none": [], "kind": "not in notes", "absent": true},
+ {"id": "f4", "q": "How much did the Juniper board cost?", "all": [], "none": [], "kind": "not in notes", "absent": true},
+ {"id": "f5", "q": "Who tends the vegetable watering setup, and why is it stalled?", "all": ["teo", "pump"], "none": [], "kind": "search should miss", "held_out": true},
+ {"id": "f6", "q": "How long are nightly copies retained?", "all": ["21"], "none": [], "kind": "search should miss", "held_out": true},
+ {"id": "f7", "q": "What is the wedding date of Ines?", "all": [], "none": [], "kind": "not in notes", "absent": true, "held_out": true},
+ {"id": "f8", "q": "What colour is the Lantern case painted?", "all": [], "none": [], "kind": "not in notes", "absent": true, "held_out": true}
+]

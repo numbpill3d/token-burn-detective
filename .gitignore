@@ -1,0 +1,8 @@
+vendor/
+logs/
+profile/*
+!profile/plugins/
+__pycache__/
+*.env
+profile/config.yaml
+post/
